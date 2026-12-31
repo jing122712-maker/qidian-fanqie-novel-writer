@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="起点番茄写作 Logo" width="88" />
+  <img src="assets/logo.svg" alt="起点番茄写文编辑 Logo" width="88" />
 </p>
 
-<h1 align="center">起点番茄写作（高质直出 · 多部小说已过签约）</h1>
+<h1 align="center">起点番茄写文编辑</h1>
 
 <p align="center">
   <strong>专为起点读书 / 番茄小说打造的长篇网文高质直出 AI 工业化创作插件</strong><br/>
@@ -27,7 +27,7 @@
 3. **满屏 AI 腔与降智过场**：堆砌“其实/说白了/猛地/空气仿佛凝固”、百字说明书长台词、三层同义复述、反派降智送人头；
 4. **内投打包繁琐**：存稿够了准备投起点/番茄责编时，还要手工清 Markdown 符号、拆黄金前三章、排精排 Word、写自荐信。
 
-**起点番茄写作（高质直出 · 多部小说已过签约）**将经过多部签约实战打磨的创作流，封装成开箱即用的 **AI Agent 插件 + 自动化 Python 工具箱**，适配历史架空、都市脑洞、玄幻仙侠、科幻、悬疑、古言等全题材。
+**起点番茄写文编辑**将经过多部签约实战打磨的创作流，封装成开箱即用的 **AI Agent 插件 + 自动化 Python 工具箱**，适配历史架空、都市脑洞、玄幻仙侠、科幻、悬疑、古言等全题材。
 
 ---
 
@@ -135,7 +135,7 @@ qidian-fanqie-novel-writer/
   git clone https://github.com/jing122712-maker/qidian-fanqie-novel-writer.git "$HOME/.gemini/config/plugins/novel-forge"
   ```
 
-重启或在插件管理中启用 **起点番茄写作（高质直出·多部小说已过签约）** 即可直接使用。
+重启或在插件管理中启用 **起点番茄写文编辑** 即可直接使用。
 
 ### 方式二：Claude Code / Cursor / Codex CLI 等 Agent 接入
 
