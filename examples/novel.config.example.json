@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "book": {
+    "title": "示例长篇小说书名",
+    "alt_title": "备用书名（可选）",
+    "author": "你的笔名",
+    "platform": "起点读书",
+    "genre": "历史架空",
+    "pov": "第一人称",
+    "created_at": "2026-01-01"
+  },
+  "paths": {
+    "chapters_dir": "01_正文",
+    "outline_file": "00_总纲与细纲/01_终极总纲.md",
+    "detail_outline_file": "00_总纲与细纲/02_统一执行细纲.md",
+    "ledger_file": "00_总纲与细纲/03_统一数值总账.json",
+    "handoff_overview": "00_项目交接总览.md",
+    "handoff_prompt": "00_新对话开局接力提示词.md",
+    "submit_dir": "03_投稿大礼包"
+  },
+  "rules": {
+    "batch_size": 2,
+    "min_chars": 2500,
+    "max_chars": 3800,
+    "golden_min": 3200,
+    "golden_max": 3600,
+    "quote_style": "curly",
+    "forbid_markdown_bold": true,
+    "banned_patterns": [
+      {
+        "pattern": "示例真实商标或禁词",
+        "message": "替换为小说内通用代称"
+      }
+    ],
+    "taboo_patterns": [
+      {
+        "pattern": "草民",
+        "message": "本书主角见官统一自称‘小民’"
+      }
+    ],
+    "style_warn_patterns": [
+      {
+        "pattern": "其实|说白了",
+        "message": "解释腔高频词，建议删去或改为角色行动体现"
+      },
+      {
+        "pattern": "猛地|骤然|蓦然",
+        "message": "高频爆发副词，建议换为具体身体或器物动作"
+      },
+      {
+        "pattern": "下意识|不由得|空气仿佛凝固|话音刚落|与此同时",
+        "message": "高频 AI 过渡/微动作套词"
+      },
+      {
+        "pattern": "眸色一暗|指节泛白|喉结轻滚",
+        "message": "模板化网文套词，建议改具体物理反应"
+      },
+      {
+        "pattern": "与其说.{1,15}不如说|一方面.{1,20}另一方面|不可否认的是|某种程度上",
+        "message": "公文辩证腔，请改回人物口语盘算"
+      }
+    ],
+    "custom_scripts": []
+  },
+  "ledger": {
+    "enabled": true,
+    "unit": "文",
+    "major_unit": "两",
+    "major_ratio": 1000
+  }
+}
